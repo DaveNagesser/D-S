@@ -2,7 +2,7 @@ body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background-color: #febdfd;
-    background-image: url('../images/hearts.png');
+    background-image: url('hearts.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -140,21 +140,21 @@ main h2{
 }
  
 .MINECRAFT{
-    background-image: url('../images/Minecraft.PNG');
+    background-image: url('Minecraft.PNG');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
 
 .ROBLOX{
-    background-image: url('../images/smallBaby.JPG');
+    background-image: url('smallBaby.JPG');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
 
 .OTHERS{
-    background-image: url('../images/OTDSbearsReal.jpg');
+    background-image: url('OTDSbearsReal.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
